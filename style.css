@@ -1,0 +1,198 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    background-color: black;
+}
+
+.container {
+    width: 70%;
+    margin: 4% auto;
+}
+
+
+.d-flex {
+    display: flex;
+}
+
+.align-items-center {
+    align-items: center;
+}
+
+
+.column-gap {
+    column-gap: 30px;
+}
+.row-gap {
+    row-gap: 30px;
+}
+
+
+.w-30 {
+    width: 30%;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.item {
+    padding: 4% 1%;
+    background-color: rgb(37, 37, 37);
+    color: white;
+    border-radius: 25px;
+        position: relative;
+        transition: 1s;
+                overflow: hidden;
+
+
+
+}
+
+.item::before {
+
+    content: "";
+    width: 35px;
+    height: 35px;
+    background-color: gold;
+    border-radius:  10px ;
+    display: block;
+    position: absolute;
+    right: 0;
+  top: 0;
+    transition: 0.5s;
+}
+
+
+.item:hover::before{
+    width: 100%;
+    height: 100%;
+}
+
+.item p {
+
+    margin-top: 4%;
+}
+
+
+
+
+
+.layer{
+    position: relative;
+    z-index: 9999;
+    
+}
+
+
+
+
+.item-2 {
+    padding: 4% 1%;
+    background-color: rgb(37, 37, 37);
+    color: white;
+    border-radius: 25px;
+        position: relative;
+        transition: 1s;
+                overflow: hidden;
+
+
+
+}
+
+.item-2::before {
+
+    content: "";
+    width: 35px;
+    height: 35px;
+    background-color: green;
+    border-radius:  10px 10px 10px 10px ;
+    display: block;
+    position: absolute;
+    right:0;
+    top: 0;
+    transition: 0.5s;
+}
+
+
+.item-2:hover::before{
+    width: 100%;
+    height: 100%;
+}
+
+.item-2 p {
+
+    margin-top: 4%;
+}
+
+
+
+
+
+.layer{
+    position: relative;
+    z-index: 9999;
+    
+}
+
+
+
+
+
+
+
+
+
+.item-3 {
+    padding: 4% 1%;
+    background-color: rgb(37, 37, 37);
+    color: white;
+    border-radius: 25px;
+        position: relative;
+        transition: 1s;
+                overflow: hidden;
+
+
+
+}
+
+.item-3::before {
+
+    content: "";
+    width: 35px;
+    height: 35px;
+    background-color: red;
+    border-radius:  10px 10px 10px 10px ;
+    display: block;
+    position: absolute;
+    right:0;
+    top: 0%;
+    transition: 0.5s;
+}
+
+
+.item-3:hover::before{
+    width: 100%;
+    height: 100%;
+}
+
+.item-3 p {
+
+    margin-top: 4%;
+}
+
+
+
+
+
+.layer{
+    position: relative;
+    z-index: 9999;
+    
+}
